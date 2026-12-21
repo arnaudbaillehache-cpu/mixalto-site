@@ -257,3 +257,22 @@ nav a[aria-current=page]{color:var(--ink);box-shadow:inset 0 -2px 0 var(--acc);p
  .mpn{grid-template-columns:1fr}
  .mpn a.r{text-align:left}
 }
+
+/* MOBILE (21/12) : menu visible sur téléphone, liste des sources alignée */
+.works span{display:block;text-align:left}
+.works i{display:inline-block;margin-right:8px;vertical-align:middle;position:relative;top:-1px}
+@media(max-width:980px){
+ header .bar{flex-wrap:wrap;row-gap:0}
+ header nav{display:flex;order:10;width:100%;overflow-x:auto;gap:20px;padding:2px 0 12px;white-space:nowrap;scrollbar-width:none}
+ header nav::-webkit-scrollbar{display:none}
+ header nav a{flex:none}
+}
+@media(max-width:600px){
+ .works .wrap{flex-direction:column;align-items:flex-start;width:fit-content;max-width:100%;gap:10px}
+ .hero .wrap{padding-bottom:32px;gap:36px}
+}
+@media(max-width:600px){
+ header nav{gap:12px;font-size:14px;justify-content:space-between}
+ .hero .promo{display:block;text-align:center;line-height:1.45}
+ .price b{font-size:38px}
+}
