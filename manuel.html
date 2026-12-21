@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manuel de Mixalto — Mixalto</title>
+<meta name="description" content="Mixalto, l'assistant DJ pour Windows compatible Rekordbox : bibliothèque rangée, sets harmoniques en 3 propositions, LIVE qui te souffle le prochain morceau. Essai gratuit 14 jours.">
+<link rel="stylesheet" href="fonts/inter.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+ <div class="wrap bar">
+  <a class="logo" href="index.html"><img src="img/logo.png" alt="">Mixalto</a>
+  <nav aria-label="Menu du site">
+   <a href="index.html">Accueil</a>
+   <a href="fonctions.html">Fonctions</a>
+   <a href="prix.html">Prix</a>
+   <a href="questions.html">Questions</a>
+   <a href="manuel.html" aria-current="page">Manuel</a>
+  </nav>
+  <span class="sp"></span>
+  <div class="lang" role="group" aria-label="Langue du site">
+   <button type="button" aria-pressed="true" id="fr">FR</button>
+   <button type="button" aria-pressed="false" id="en">EN</button>
+  </div>
+  <a class="btn btn-acc" href="telecharger.html">Essai gratuit</a>
+ </div>
+</header>
+
+<main>
+<section class="wrap pagehead"><h1>Manuel de Mixalto</h1><p>Tout ce qu'il faut savoir sur Mixalto, écran par écran, avec de vraies captures de l'appli. Mixalto est une appli pour <b>Windows</b>, compatible <b>Rekordbox</b>.</p></section><section class="wrap mhome"><div class="mgrid"><a class="mcard" href="manuel-1.html"><span>1</span>Bienvenue dans Mixalto</a><a class="mcard" href="manuel-2.html"><span>2</span>Installer Mixalto et le premier lancement</a><a class="mcard" href="manuel-3.html"><span>3</span>Mes sources : d'où vient ta musique</a><a class="mcard" href="manuel-4.html"><span>4</span>Accueil</a><a class="mcard" href="manuel-5.html"><span>5</span>Bibliothèque</a><a class="mcard" href="manuel-6.html"><span>6</span>Rangement par genre</a><a class="mcard" href="manuel-7.html"><span>7</span>Créer un set</a><a class="mcard" href="manuel-8.html"><span>8</span>Mes sets</a><a class="mcard" href="manuel-9.html"><span>9</span>LIVE avec Rekordbox</a><a class="mcard" href="manuel-10.html"><span>10</span>Companion NEXT</a><a class="mcard" href="manuel-11.html"><span>11</span>Réglages</a><a class="mcard" href="manuel-12.html"><span>12</span>Licence et mises à jour</a><a class="mcard" href="manuel-13.html"><span>13</span>Problèmes fréquents</a><a class="mcard" href="manuel-14.html"><span>14</span>Petit lexique</a></div><p class="mver">Version du manuel : décembre 2026 (Mixalto 4.0.44). Le même manuel est dans l’appli : Réglages › Aide › Manuel.</p><p style="text-align:center"><a class="btn btn-acc" href="manuel-1.html">Commencer la lecture</a></p></section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <div style="display:flex;flex-direction:column;gap:12px">
+   <span class="logo" style="color:var(--ink)"><img src="img/logo.png" alt="">Mixalto</span>
+   <span>L'assistant DJ pour Windows, compatible Rekordbox.</span>
+  </div>
+  <div class="fcols">
+   <div><h4>Mixalto</h4><a href="fonctions.html">Fonctions</a><a href="prix.html">Prix</a><a href="telecharger.html">Essai gratuit</a></div>
+   <div><h4>Aide</h4><a href="manuel.html">Manuel</a><a href="questions.html">Questions fréquentes</a><a href="questions.html">contact@mixalto.com</a></div>
+   <div><h4>Légal</h4><a href="cgv.html">Conditions générales de vente</a><a href="mentions-legales.html">Mentions légales</a><a href="confidentialite.html">Confidentialité</a></div>
+  </div>
+  <p class="legal">© 2026 Mixalto · NEWHORIZON. Rekordbox est une marque d'AlphaTheta Corporation ; Serato, Traktor et VirtualDJ appartiennent à leurs propriétaires. Mixalto n'est affilié à aucun d'eux. Photos : Unsplash.</p>
+ </div>
+</footer>
+
+<dialog id="big"><img alt="" id="bigimg"><button type="button" id="close" aria-label="Fermer">×</button></dialog>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+{
+ const d=document.getElementById('big'),bi=document.getElementById('bigimg');
+ document.querySelectorAll('[data-big]').forEach(b=>b.addEventListener('click',()=>{bi.src=b.dataset.big;bi.alt=b.querySelector('img').alt;d.showModal()}));
+ document.getElementById('close').addEventListener('click',()=>d.close());
+ d.addEventListener('click',e=>{if(e.target===d)d.close()});
+ const t=document.getElementById('toast');let h;
+ const say=m=>{t.textContent=m;t.style.display='block';clearTimeout(h);h=setTimeout(()=>t.style.display='none',3200)};
+ const fr=document.getElementById('fr'),en=document.getElementById('en');
+ en.addEventListener('click',()=>{location.href='en/manuel.html'});
+ fr.addEventListener('click',()=>{fr.setAttribute('aria-pressed','true');en.setAttribute('aria-pressed','false')});
+}
+</script>
+</body>
+</html>

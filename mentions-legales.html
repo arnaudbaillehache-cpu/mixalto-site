@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mentions légales — Mixalto</title>
+<link rel="stylesheet" href="fonts/inter.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+ <div class="wrap bar">
+  <a class="logo" href="index.html"><img src="img/logo.png" alt="">Mixalto</a>
+  <nav aria-label="Menu du site">
+   <a href="index.html">Accueil</a>
+   <a href="fonctions.html">Fonctions</a>
+   <a href="prix.html">Prix</a>
+   <a href="questions.html">Questions</a>
+   <a href="manuel.html">Manuel</a>
+  </nav>
+  <span class="sp"></span>
+  <div class="lang" role="group" aria-label="Langue du site">
+   <button type="button" aria-pressed="true" id="fr">FR</button>
+   <button type="button" aria-pressed="false" id="en">EN</button>
+  </div>
+  <a class="btn btn-acc" href="telecharger.html">Essai gratuit</a>
+ </div>
+</header>
+<main class="doc">
+
+<h1>Mentions légales</h1>
+<p class="maj">Mise à jour le 13 décembre 2026</p>
+
+<h2>Éditeur du site</h2>
+<div class="box"><p><b>Arnaud Baillehache</b>, entrepreneur individuel, nom commercial <b>NEWHORIZON</b><br>
+54 rue Pierre Curie, 78130 Les Mureaux, France<br>
+SIRET 939 833 067 00019 · RCS Versailles<br>
+TVA non applicable, article 293 B du Code général des impôts<br>
+E-mail : contact@mixalto.com</p></div>
+<p>Téléphone : 06 28 81 09 68</p>
+<p>Directeur de la publication : Arnaud Baillehache.</p>
+
+<h2>Hébergeur</h2>
+<div class="box"><p><b>OVH SAS</b><br>2 rue Kellermann, 59100 Roubaix, France<br>Téléphone : 1007 · ovhcloud.com</p></div>
+
+<h2>Vente et paiement</h2>
+<p>Les paiements sont traités par <b>Gumroad, Inc.</b> (États-Unis), plateforme de vente utilisée par Mixalto. Voir les <a href="cgv.html">conditions générales de vente</a>.</p>
+
+<h2>Propriété intellectuelle</h2>
+<p>Le nom Mixalto, son logo, les textes, les captures d'écran et le logiciel sont la propriété de l'éditeur. Toute reproduction sans accord est interdite.</p>
+<p>Photos : Unsplash (licence Unsplash).</p>
+<p>Rekordbox est une marque d'AlphaTheta Corporation. Serato, Traktor et VirtualDJ appartiennent à leurs propriétaires respectifs. Mixalto n'est affilié à aucune de ces sociétés. Les pochettes d'albums visibles sur les captures appartiennent à leurs auteurs.</p>
+
+<h2>Contact</h2>
+<p>contact@mixalto.com</p>
+
+</main>
+<footer>
+ <div class="wrap">
+  <div style="display:flex;flex-direction:column;gap:12px">
+   <span class="logo" style="color:var(--ink)"><img src="img/logo.png" alt="">Mixalto</span>
+   <span>L'assistant DJ pour Windows, compatible Rekordbox.</span>
+  </div>
+  <div class="fcols">
+   <div><h4>Mixalto</h4><a href="fonctions.html">Fonctions</a><a href="prix.html">Prix</a><a href="telecharger.html">Essai gratuit</a></div>
+   <div><h4>Aide</h4><a href="manuel.html">Manuel</a><a href="questions.html">Questions fréquentes</a><a href="questions.html">contact@mixalto.com</a></div>
+   <div><h4>Légal</h4><a href="cgv.html">Conditions générales de vente</a><a href="mentions-legales.html">Mentions légales</a><a href="confidentialite.html">Confidentialité</a></div>
+  </div>
+  <p class="legal">© 2026 Mixalto · NEWHORIZON. Rekordbox est une marque d'AlphaTheta Corporation ; Serato, Traktor et VirtualDJ appartiennent à leurs propriétaires. Mixalto n'est affilié à aucun d'eux. Photos : Unsplash.</p>
+ </div>
+</footer>
+<div class="toast" id="toast" role="status"></div>
+<script>
+{
+ const t=document.getElementById('toast');let h;
+ const say=m=>{t.textContent=m;t.style.display='block';clearTimeout(h);h=setTimeout(()=>t.style.display='none',3200)};
+ document.getElementById('en').addEventListener('click',()=>{location.href='en/mentions-legales.html'});
+}
+</script>
+</body>
+</html>

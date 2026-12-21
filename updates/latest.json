@@ -1,0 +1,11 @@
+{
+    "version":  "4.0.44",
+    "notes":  "• Nouveau look sur toutes les pages : bandeaux photo en haute définition, une couleur par page, barre de gauche réorganisée.\n• Mes sources et Rangement s\u0027ouvrent instantanément, même avec une grande bibliothèque.\n• Créer un set s\u0027ouvre en haut de la page, avec son bandeau lisible sur les écrans de portable.\n• Mises à jour automatiques : Mixalto te prévient quand une nouvelle version sort et l\u0027installe en un clic, sans toucher à ta bibliothèque, tes sets ni tes réglages.",
+    "pub_date":  "2026-12-21T14:31:56Z",
+    "platforms":  {
+                      "windows-x86_64":  {
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNkcrOWYvWUJBb3lHcTdiMlFza25ta3BjN0hEQVczR2ZmUHZUR29KMUR1WUZzOVNuUWZkR1EyL3dWMkIxRWtSaTNLMFc1SUZFYVVVMUZ4NkRYSTBGZ3JPMjdIdkI3Q2cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODYzNTExCWZpbGU6TWl4YWx0b180LjAuNDRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjQuMC40NAoxRlhONDNsYUdFZnptUGYveS9kVkNoWXUxbHhoVldwWThRdHBDNExWcVpDcVJxem1VQkZyRDNuemhXVXdRWnFvcU9vYWlCWnFMbi9ROG5LZ0xWYnFEUT09Cg==",
+                                             "url":  "https://mixalto.com/updates/Mixalto_4.0.44_x64-setup.exe"
+                                         }
+                  }
+}

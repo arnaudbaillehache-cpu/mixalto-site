@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FAQ — Mixalto</title>
+<meta name="description" content="Mixalto, the DJ assistant for Windows that works with Rekordbox: an organised library, harmonic sets in 3 options, and a LIVE screen that suggests your next track. 14-day free trial.">
+<link rel="stylesheet" href="../fonts/inter.css">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<header>
+ <div class="wrap bar">
+  <a class="logo" href="index.html"><img src="../img/logo.png" alt="">Mixalto</a>
+  <nav aria-label="Site menu">
+   <a href="index.html">Home</a>
+   <a href="fonctions.html">Features</a>
+   <a href="prix.html">Pricing</a>
+   <a href="questions.html" aria-current="page">FAQ</a>
+   <a href="manuel.html">Manual</a>
+  </nav>
+  <span class="sp"></span>
+  <div class="lang" role="group" aria-label="Site language">
+   <button type="button" aria-pressed="false" id="fr">FR</button>
+   <button type="button" aria-pressed="true" id="en">EN</button>
+  </div>
+  <a class="btn btn-acc" href="telecharger.html">Free trial</a>
+ </div>
+</header>
+
+<main>
+<div style="height:24px"></div><section class="faq" id="questions" style="border-top:0;background:transparent">
+ <div class="wrap">
+  <div class="head">
+   <h2>Frequently asked questions</h2>
+   <p>Another question? Write to <b>contact@mixalto.com</b>, or read the <a href="manuel.html" style="color:var(--acc);font-weight:700">full manual</a>.</p>
+  </div>
+  <div class="qs">
+   <details open><summary>Does Mixalto work on Mac?</summary><p>No. Mixalto is made for <b>Windows 10 and 11</b> only.</p></details>
+   <details><summary>Do I need Rekordbox to use Mixalto?</summary><p>No, but it's recommended. With Rekordbox, Mixalto reads your XML export (playlists, cues, ratings, history) and LIVE follows your decks. With Serato, Traktor, VirtualDJ or no DJ software, Mixalto reads your music folders directly.</p></details>
+   <details><summary>Does Mixalto change my files or my Rekordbox library?</summary><p>Never. Mixalto keeps its analysis separate. Only Sort by genre can copy or move files, and only if you choose to and confirm.</p></details>
+   <details><summary>Does my music go online?</summary><p>No. Analysis happens on your PC. If you turn on artwork search, Mixalto only sends the artist and title to MusicBrainz, never a file, and never during LIVE.</p></details>
+   <details><summary>What happens when the 14-day trial ends?</summary><p>Nothing is deleted. Without a licence, Mixalto only opens a demo library: your library, sets and settings are set aside on your PC. As soon as you activate your licence (Settings › License), everything comes back as before.</p></details>
+   <details><summary>One-time purchase or subscription?</summary><p>The one-time purchase (€59) gives you Mixalto forever, with 1 year of updates. After that, <a href="https://newhorizonapps.gumroad.com/l/mixalto-prolongation?wanted=true" style="color:var(--acc);font-weight:700">€29/year</a> if you want to keep getting new features. A subscription (€6.99/month or €59/year) always includes the latest version.</p></details>
+   <details><summary>On how many computers?</summary><p>One licence works on <b>2 computers</b>, for example your DJ PC and your laptop. Changing PC? Write to contact@mixalto.com and we free up the old one.</p></details>
+   <details><summary>How do I cancel my subscription?</summary><p>From the link in the email Gumroad sends after your purchase. The subscription ends at the end of the period already paid.</p></details>
+   <details><summary>Can I get a refund?</summary><p>Yes, within 14 days of purchase. Write to contact@mixalto.com or reply to Gumroad's receipt email. And if Mixalto doesn't work on your PC, write to us first: we'll look for a fix with you. Details in the <a href=\"cgv.html\" style=\"color:var(--acc);font-weight:600\">terms of sale</a>.</p></details>
+   <details><summary>How do updates work?</summary><p>Mixalto tells you when a new version is out and installs it in one click. Your library, sets and settings are kept.</p></details>
+   <details><summary>Which languages?</summary><p>French, English, Spanish, Italian and Chinese. You pick the language the first time you open Mixalto and can change it in Settings.</p></details>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <div style="display:flex;flex-direction:column;gap:12px">
+   <span class="logo" style="color:var(--ink)"><img src="../img/logo.png" alt="">Mixalto</span>
+   <span>The DJ assistant for Windows, Rekordbox compatible.</span>
+  </div>
+  <div class="fcols">
+   <div><h4>Mixalto</h4><a href="fonctions.html">Features</a><a href="prix.html">Pricing</a><a href="telecharger.html">Free trial</a></div>
+   <div><h4>Help</h4><a href="manuel.html">Manual</a><a href="questions.html">Frequently asked questions</a><a href="questions.html">contact@mixalto.com</a></div>
+   <div><h4>Legal</h4><a href="cgv.html">Terms of sale</a><a href="mentions-legales.html">Legal notice</a><a href="confidentialite.html">Privacy</a></div>
+  </div>
+  <p class="legal">© 2026 Mixalto · NEWHORIZON. Rekordbox is a trademark of AlphaTheta Corporation; Serato, Traktor and VirtualDJ belong to their owners. Mixalto is not affiliated with any of them. Photos: Unsplash.</p>
+ </div>
+</footer>
+
+<dialog id="big"><img alt="" id="bigimg"><button type="button" id="close" aria-label="Close">×</button></dialog>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+{
+ const d=document.getElementById('big'),bi=document.getElementById('bigimg');
+ document.querySelectorAll('[data-big]').forEach(b=>b.addEventListener('click',()=>{bi.src=b.dataset.big;bi.alt=b.querySelector('img').alt;d.showModal()}));
+ document.getElementById('close').addEventListener('click',()=>d.close());
+ d.addEventListener('click',e=>{if(e.target===d)d.close()});
+ const t=document.getElementById('toast');let h;
+ const say=m=>{t.textContent=m;t.style.display='block';clearTimeout(h);h=setTimeout(()=>t.style.display='none',3200)};
+ const fr=document.getElementById('fr'),en=document.getElementById('en');
+ fr.addEventListener('click',()=>{location.href='../questions.html'});
+ 
+}
+</script>
+</body>
+</html>

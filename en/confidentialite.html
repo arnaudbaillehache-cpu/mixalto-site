@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy — Mixalto</title>
+<link rel="stylesheet" href="../fonts/inter.css">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header>
+ <div class="wrap bar">
+  <a class="logo" href="index.html"><img src="../img/logo.png" alt="">Mixalto</a>
+  <nav aria-label="Site menu">
+   <a href="index.html">Home</a>
+   <a href="fonctions.html">Features</a>
+   <a href="prix.html">Pricing</a>
+   <a href="questions.html">FAQ</a>
+   <a href="manuel.html">Manual</a>
+  </nav>
+  <span class="sp"></span>
+  <div class="lang" role="group" aria-label="Site language">
+   <button type="button" aria-pressed="false" id="fr">FR</button>
+   <button type="button" aria-pressed="true" id="en">EN</button>
+  </div>
+  <a class="btn btn-acc" href="telecharger.html">Free trial</a>
+ </div>
+</header>
+<main class="doc">
+
+<h1>Privacy</h1>
+<p class="maj">Updated on 13 December 2026</p>
+<p>In short: <b>your music stays on your computer</b>. Mixalto sells no data and shows no ads.</p>
+
+<h2>Who is responsible</h2>
+<p>Arnaud Baillehache (NEWHORIZON), publisher of Mixalto. Contact: contact@mixalto.com.</p>
+
+<h2>On the mixalto.com website</h2>
+<ul>
+<li>The website asks for no account and sets no tracking or advertising cookies.</li>
+<li>The host (OVH) keeps technical connection logs (IP address, date, page) for security, for a limited time.</li>
+<li>The website's fonts are hosted on mixalto.com, with no call to Google.</li>
+</ul>
+
+<h2>When you buy</h2>
+<p>Payment is made with <b>Gumroad</b>. Gumroad collects your name, email, country and payment details, under its own privacy policy. Mixalto only receives your email, country, the plan you bought and your licence key, to manage your licence, send you useful information (receipt, renewal) and answer your questions. This data is kept for as long as your licence, then for as long as the law requires for sales.</p>
+
+<h2>In the Mixalto app</h2>
+<ul>
+<li><b>Your library, analysis, sets and settings</b> stay on your computer. BPM and key analysis happens on your PC. No music file is ever sent over the internet.</li>
+<li><b>Artwork from the internet</b> (a setting you can turn off): Mixalto only sends the artist and title to <b>MusicBrainz</b> and the Cover Art Archive to find a cover. Never a file, never during LIVE.</li>
+<li><b>Updates</b> : Mixalto asks mixalto.com whether a new version exists. Only your IP address and the version number are sent, as with any web page.</li>
+<li><b>Licence</b> : to activate Mixalto, your licence key and an anonymous ID for your computer are checked with Gumroad, to enforce the 2-computer limit.</li>
+<li><b>LIVE</b> : Mixalto reads the Rekordbox screen on your PC to know what's playing. These images stay on your computer and are never sent.</li>
+<li><b>Diagnostic report</b> : it is only created if you ask for it, and you decide whether to send it to us.</li>
+</ul>
+
+<h2>Your rights</h2>
+<p>You can ask to see, correct or delete your data, or object to its use, by writing to contact@mixalto.com. If you're not satisfied with the answer, you can contact the CNIL, the French data protection authority (cnil.fr).</p>
+
+</main>
+<footer>
+ <div class="wrap">
+  <div style="display:flex;flex-direction:column;gap:12px">
+   <span class="logo" style="color:var(--ink)"><img src="../img/logo.png" alt="">Mixalto</span>
+   <span>The DJ assistant for Windows, Rekordbox compatible.</span>
+  </div>
+  <div class="fcols">
+   <div><h4>Mixalto</h4><a href="fonctions.html">Features</a><a href="prix.html">Pricing</a><a href="telecharger.html">Free trial</a></div>
+   <div><h4>Help</h4><a href="manuel.html">Manual</a><a href="questions.html">Frequently asked questions</a><a href="questions.html">contact@mixalto.com</a></div>
+   <div><h4>Legal</h4><a href="cgv.html">Terms of sale</a><a href="mentions-legales.html">Legal notice</a><a href="confidentialite.html">Privacy</a></div>
+  </div>
+  <p class="legal">© 2026 Mixalto · NEWHORIZON. Rekordbox is a trademark of AlphaTheta Corporation; Serato, Traktor and VirtualDJ belong to their owners. Mixalto is not affiliated with any of them. Photos: Unsplash.</p>
+ </div>
+</footer>
+<div class="toast" id="toast" role="status"></div>
+<script>
+{
+ const t=document.getElementById('toast');let h;
+ const say=m=>{t.textContent=m;t.style.display='block';clearTimeout(h);h=setTimeout(()=>t.style.display='none',3200)};
+ document.getElementById('fr').addEventListener('click',()=>{location.href='../confidentialite.html'});
+}
+</script>
+</body>
+</html>
