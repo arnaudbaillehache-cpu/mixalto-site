@@ -276,3 +276,9 @@ nav a[aria-current=page]{color:var(--ink);box-shadow:inset 0 -2px 0 var(--acc);p
  .hero .promo{display:block;text-align:center;line-height:1.45}
  .price b{font-size:38px}
 }
+
+/* BIENTÔT (22/12) */
+.soon{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;margin:18px 0 0;padding:10px 14px;border:1px solid rgba(255,140,40,.45);border-radius:12px;background:rgba(255,120,30,.10);font-size:14.5px;color:rgba(255,255,255,.85);width:fit-content;max-width:100%}
+.soon b{color:#fff}
+.tag-soon{background:var(--acc);color:#111;font-weight:700;font-size:12px;text-transform:uppercase;letter-spacing:.04em;padding:3px 9px;border-radius:20px}
+.hero .soon{margin-left:auto;margin-right:auto}
