@@ -1,11 +1,11 @@
 {
-    "version":  "4.0.44",
-    "notes":  "• Nouveau look sur toutes les pages : bandeaux photo en haute définition, une couleur par page, barre de gauche réorganisée.\n• Mes sources et Rangement s\u0027ouvrent instantanément, même avec une grande bibliothèque.\n• Créer un set s\u0027ouvre en haut de la page, avec son bandeau lisible sur les écrans de portable.\n• Mises à jour automatiques : Mixalto te prévient quand une nouvelle version sort et l\u0027installe en un clic, sans toucher à ta bibliothèque, tes sets ni tes réglages.",
-    "pub_date":  "2026-12-21T16:01:12Z",
-    "platforms":  {
-                      "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNkcrOWYvWUJBb3l4Z1UvbWJNRHpCZGgwaDAvSU1zYnR1U01TaWRWaHlxaHp4Zm5WTnZDMGNtekF1elB6S2g3OU1NK242UG90SE1HSUxvR3dIWThZempGbXNXTkpZSXd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODY4ODY3CWZpbGU6TWl4YWx0b180LjAuNDRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjQuMC40NApPYURMVTZyTUZjOXZhVEJyeTBrbEtpQTBydXY3WTI5LzFlZTQvM1Z4cXJzWjNzSDlyempscm1JMDRuMWpITndPWXo1NkQzd1pVc3FjeEJnOEFDRmJDdz09Cg==",
-                                             "url":  "https://github.com/arnaudbaillehache-cpu/mixalto-site/releases/download/v4.0.44/Mixalto_4.0.44_x64-setup.exe"
-                                         }
-                  }
+    "version": "4.0.45",
+    "notes": "• Manuel à jour : l'abonnement annuel est à 39 € par an (achat unique 59 € inchangé).\n• Le manuel précise que le LIVE et le Companion NEXT marchent avec Rekordbox pour l'instant ; Serato et une version Mac arrivent bientôt.",
+    "pub_date": "2026-12-25T08:58:34Z",
+    "platforms": {
+        "windows-x86_64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNkcrOWYvWUJBbzM2SXhJMk1YaEhBU1RFWTlYajQrNDl2c1pLWFo3QXF5aUJ1T3d2NzNPSzJiYWZQRzR4bGRQUEQvYU1iNGxCVk9hZkZDQjVJRzdDRi9hdkE0TXR1Y3c0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTg5MTA5CWZpbGU6TWl4YWx0b180LjAuNDVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjQuMC40NQp1ZmVtcUZFOVMrMHNtQzR3RU1iai9nejlhcWFQYWlQSjl5YU5rWnpPU3dZT001MVFFTG4wMytaN2xFMng3SkVLUTgyQytZOXY4ZE5MZ1VnV2srZmhCdz09Cg==",
+            "url": "https://github.com/arnaudbaillehache-cpu/mixalto-site/releases/download/v4.0.45/Mixalto_4.0.45_x64-setup.exe"
+        }
+    }
 }
