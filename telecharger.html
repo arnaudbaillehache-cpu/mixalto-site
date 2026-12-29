@@ -6,7 +6,7 @@
 <title>Télécharger Mixalto pour Windows — essai gratuit 14 jours</title>
 <meta name="description" content="Télécharge Mixalto, l&#x27;assistant DJ pour Windows 10 et 11 compatible Rekordbox. Essai gratuit de 14 jours, toutes les fonctions, sans carte bancaire.">
 <link rel="stylesheet" href="fonts/inter.css">
-<link rel="stylesheet" href="style.css?v=20261222">
+<link rel="stylesheet" href="style.css?v=20261229">
 <!-- seo -->
 <link rel="canonical" href="https://mixalto.com/telecharger.html">
 <link rel="alternate" hreflang="fr" href="https://mixalto.com/telecharger.html">
@@ -25,6 +25,7 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <!-- /seo -->
+<script>if(/Android|iPhone|iPad|iPod|Mobi/i.test(navigator.userAgent)||(navigator.platform==="MacIntel"&&navigator.maxTouchPoints>1))document.documentElement.classList.add("tel")</script>
 </head>
 <body>
 
@@ -54,8 +55,10 @@
    <h1>Télécharger Mixalto pour Windows</h1>
    <p class="lead2">Essai gratuit de <b>14 jours</b>, toutes les fonctions débloquées. Sans carte bancaire, sans compte à créer.</p>
    <div class="cta" style="margin-top:8px">
-    <a class="btn btn-acc big" href="https://github.com/arnaudbaillehache-cpu/mixalto-site/releases/download/v4.0.45/Mixalto_4.0.45_x64-setup.exe" download data-dl data-goatcounter-click="telechargement" data-goatcounter-title="Téléchargement de l'installateur"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Télécharger l'essai gratuit</a>
+    <button type="button" class="btn btn-acc big tel-only" data-lien-pc data-goatcounter-click="lien-pc" data-goatcounter-title="Lien envoyé vers le PC"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="13" height="9" rx="1.5"/><path d="M6 17h5M8.5 13v4"/><rect x="16" y="8" width="6" height="12" rx="1.5"/><path d="M18.5 17.5h1"/></svg>M'envoyer le lien pour mon PC</button>
+    <a class="btn btn-acc big pc-only" href="https://github.com/arnaudbaillehache-cpu/mixalto-site/releases/download/v4.0.45/Mixalto_4.0.45_x64-setup.exe" download data-dl data-goatcounter-click="telechargement" data-goatcounter-title="Téléchargement de l'installateur"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Télécharger l'essai gratuit</a>
    </div>
+   <p class="tel-note">Mixalto s'installe sur un <b>PC Windows</b>. Envoie-toi le lien par mail ou WhatsApp, puis ouvre-le sur ton ordinateur.</p>
    <p class="small">Mixalto 4.0.45 · Windows 10 et 11 (64 bits) · installateur .exe</p>
    <p class="soon"><span>LIVE et Companion NEXT : <b>Rekordbox uniquement</b></span><span class="tag-soon">Bientôt</span><span><b>Serato</b> et version <b>Mac</b></span></p>
   </div>
@@ -133,6 +136,7 @@
  fr.addEventListener('click',()=>{fr.setAttribute('aria-pressed','true');en.setAttribute('aria-pressed','false')});
 }
 </script>
+<script src="tel.js"></script>
 <script data-goatcounter="https://mixalto.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
