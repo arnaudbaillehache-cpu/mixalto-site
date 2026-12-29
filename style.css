@@ -282,3 +282,9 @@ nav a[aria-current=page]{color:var(--ink);box-shadow:inset 0 -2px 0 var(--acc);p
 .soon b{color:#fff}
 .tag-soon{background:var(--acc);color:#111;font-weight:700;font-size:12px;text-transform:uppercase;letter-spacing:.04em;padding:3px 9px;border-radius:20px}
 .hero .soon{margin-left:auto;margin-right:auto}
+
+/* TÉLÉPHONE (29/12) : bouton « M'envoyer le lien pour mon PC » à la place du téléchargement */
+.tel-only,.tel-note{display:none!important}
+html.tel .tel-only{display:inline-flex!important}
+html.tel .tel-note{display:block!important;margin:12px 0 0;font-size:15px;line-height:1.5;opacity:.9;max-width:34em}
+html.tel .pc-only{display:none!important}

@@ -6,7 +6,7 @@
 <title>Mixalto — logiciel DJ pour Windows, compatible Rekordbox</title>
 <meta name="description" content="Mixalto, l&#x27;assistant DJ pour Windows compatible Rekordbox : bibliothèque rangée, sets harmoniques en 3 propositions et écran LIVE qui te souffle le prochain morceau. Essai gratuit 14 jours.">
 <link rel="stylesheet" href="fonts/inter.css">
-<link rel="stylesheet" href="style.css?v=20261222">
+<link rel="stylesheet" href="style.css?v=20261229">
 <!-- seo -->
 <link rel="canonical" href="https://mixalto.com/">
 <link rel="alternate" hreflang="fr" href="https://mixalto.com/">
@@ -26,6 +26,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Mixalto", "url": "https://mixalto.com/", "description": "Mixalto, l'assistant DJ pour Windows compatible Rekordbox : bibliothèque rangée, sets harmoniques en 3 propositions et écran LIVE qui te souffle le prochain morceau. Essai gratuit 14 jours.", "applicationCategory": "MultimediaApplication", "applicationSubCategory": "DJ software", "operatingSystem": "Windows 10, Windows 11", "softwareVersion": "4.0.45", "inLanguage": ["fr", "en"], "image": "https://mixalto.com/img/partage.jpg", "screenshot": "https://mixalto.com/img/appli-accueil.jpg", "downloadUrl": "https://mixalto.com/telecharger.html", "publisher": {"@type": "Organization", "name": "NEWHORIZON", "url": "https://mixalto.com/"}, "offers": [{"@type": "Offer", "name": "Achat unique", "price": "59.00", "priceCurrency": "EUR", "url": "https://newhorizonapps.gumroad.com/l/mixalto"}, {"@type": "Offer", "name": "Abonnement mensuel", "price": "6.99", "priceCurrency": "EUR", "url": "https://newhorizonapps.gumroad.com/l/mixalto-abonnement"}, {"@type": "Offer", "name": "Abonnement annuel", "price": "39.00", "priceCurrency": "EUR", "url": "https://newhorizonapps.gumroad.com/l/mixalto-abonnement"}]}</script>
 <!-- /seo -->
+<script>if(/Android|iPhone|iPad|iPod|Mobi/i.test(navigator.userAgent)||(navigator.platform==="MacIntel"&&navigator.maxTouchPoints>1))document.documentElement.classList.add("tel")</script>
 </head>
 <body>
 
@@ -57,9 +58,11 @@
    <h1>Le bon morceau, au bon ton, <span>en plein live.</span></h1>
    <p class="lead">Mixalto est l'assistant DJ pour <b>Windows</b>, compatible <b>Rekordbox</b>. Il range ta musique, te prépare des sets qui s'enchaînent juste et te souffle le prochain titre pendant que tu mixes.</p>
    <div class="cta">
-    <a class="btn btn-acc" href="telecharger.html">Essayer gratuitement 14 jours</a>
+    <button type="button" class="btn btn-acc tel-only" data-lien-pc data-goatcounter-click="lien-pc" data-goatcounter-title="Lien envoyé vers le PC"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="13" height="9" rx="1.5"/><path d="M6 17h5M8.5 13v4"/><rect x="16" y="8" width="6" height="12" rx="1.5"/><path d="M18.5 17.5h1"/></svg>M'envoyer le lien pour mon PC</button>
+    <a class="btn btn-acc pc-only" href="telecharger.html">Essayer gratuitement 14 jours</a>
     <a class="btn btn-ghost" href="prix.html">Voir les prix</a>
    </div>
+   <p class="tel-note">Mixalto s'installe sur un <b>PC Windows</b>. Envoie-toi le lien par mail ou WhatsApp, puis ouvre-le sur ton ordinateur.</p>
    <div class="reass">
     <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Windows 10 et 11</span>
     <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Compatible Rekordbox</span>
@@ -143,6 +146,7 @@
  fr.addEventListener('click',()=>{fr.setAttribute('aria-pressed','true');en.setAttribute('aria-pressed','false')});
 }
 </script>
+<script src="tel.js"></script>
 <script data-goatcounter="https://mixalto.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
