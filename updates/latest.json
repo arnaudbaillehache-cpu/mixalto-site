@@ -1,11 +1,11 @@
 {
-    "version": "4.0.45",
-    "notes": "• Manuel à jour : l'abonnement annuel est à 39 € par an (achat unique 59 € inchangé).\n• Le manuel précise que le LIVE et le Companion NEXT marchent avec Rekordbox pour l'instant ; Serato et une version Mac arrivent bientôt.",
-    "pub_date": "2026-12-25T08:58:34Z",
+    "version": "4.0.47",
+    "notes": "• Créer un set : un titre imposé (Départ, Moment fort, Final) sans genre, ou d'un autre genre que celui demandé, ne bloque plus la création du set. Le BPM et la tonalité restent vérifiés.\n• « Créer un set à partir de ce titre » se termine quand on relance Mixalto (tes réglages reviennent), et la case Départ affiche le vrai titre imposé.",
+    "pub_date": "2026-12-30T16:36:03Z",
     "platforms": {
         "windows-x86_64": {
-            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNkcrOWYvWUJBbzM2SXhJMk1YaEhBU1RFWTlYajQrNDl2c1pLWFo3QXF5aUJ1T3d2NzNPSzJiYWZQRzR4bGRQUEQvYU1iNGxCVk9hZkZDQjVJRzdDRi9hdkE0TXR1Y3c0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTg5MTA5CWZpbGU6TWl4YWx0b180LjAuNDVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjQuMC40NQp1ZmVtcUZFOVMrMHNtQzR3RU1iai9nejlhcWFQYWlQSjl5YU5rWnpPU3dZT001MVFFTG4wMytaN2xFMng3SkVLUTgyQytZOXY4ZE5MZ1VnV2srZmhCdz09Cg==",
-            "url": "https://github.com/arnaudbaillehache-cpu/mixalto-site/releases/download/v4.0.45/Mixalto_4.0.45_x64-setup.exe"
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNkcrOWYvWUJBbzhPVGZMYU50RTIrK29aOHQvV1MzaFRyYm93TjNDanJKVktpaEF6NUZVZDU1Y3V4Ni9YTEs5UitTSGVqMjNCSzQ3OUJwV2thR2txdUhjdDVWc1Y1T3c0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjQyNjkzCWZpbGU6TWl4YWx0b180LjAuNDdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjQuMC40NwpRd1JZVXQxMC9iWldNQ2UzN2hweC9RdnhKMWUvdDVwQXU4TGZuQW5rbjAzbjRmOHpablA5MEJRdzlyMmI4VDJNQ2VjaG9LdERJZTgveisrdEZ4aHFCdz09Cg==",
+            "url": "https://github.com/arnaudbaillehache-cpu/mixalto-site/releases/download/v4.0.47/Mixalto_4.0.47_x64-setup.exe"
         }
     }
 }
