@@ -1,11 +1,11 @@
 {
-    "version": "4.0.47",
-    "notes": "• Créer un set : un titre imposé (Départ, Moment fort, Final) sans genre, ou d'un autre genre que celui demandé, ne bloque plus la création du set. Le BPM et la tonalité restent vérifiés.\n• « Créer un set à partir de ce titre » se termine quand on relance Mixalto (tes réglages reviennent), et la case Départ affiche le vrai titre imposé.",
-    "pub_date": "2026-12-30T16:36:03Z",
+    "version": "4.0.48",
+    "notes": "• Créer un set : pendant la recherche des 3 propositions, un grand panneau montre l'avancement, puis « Tes 3 sets sont prêts » et l'écran descend tout seul sur les propositions.\n• Les bulles d'aide ne répètent plus le nom du bouton, et 8 réglages de Créer un set ont maintenant une vraie explication.\n• Rappel 4.0.47 : un titre imposé sans genre, ou d'un autre genre, ne bloque plus la création du set.",
+    "pub_date": "2026-12-30T17:14:15Z",
     "platforms": {
         "windows-x86_64": {
-            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNkcrOWYvWUJBbzhPVGZMYU50RTIrK29aOHQvV1MzaFRyYm93TjNDanJKVktpaEF6NUZVZDU1Y3V4Ni9YTEs5UitTSGVqMjNCSzQ3OUJwV2thR2txdUhjdDVWc1Y1T3c0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjQyNjkzCWZpbGU6TWl4YWx0b180LjAuNDdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjQuMC40NwpRd1JZVXQxMC9iWldNQ2UzN2hweC9RdnhKMWUvdDVwQXU4TGZuQW5rbjAzbjRmOHpablA5MEJRdzlyMmI4VDJNQ2VjaG9LdERJZTgveisrdEZ4aHFCdz09Cg==",
-            "url": "https://github.com/arnaudbaillehache-cpu/mixalto-site/releases/download/v4.0.47/Mixalto_4.0.47_x64-setup.exe"
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNkcrOWYvWUJBb3gvczNpMEgyY041YlgxbHdKWFpzMmVTcEZXWnNJNDVHWktxcEo1Z1I5dmtFVDNGbHVJcFVwNnZKYk1DMHQ4T0FiRFNOM1lLaFhxSXBOM2FmRFV1S0FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjUwNDgzCWZpbGU6TWl4YWx0b180LjAuNDhfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjQuMC40OApoNW1xQ0M5WjUyQ2tUY1ZxWkdHZ2hMTTFZMGNlamNGNWszaDhCODU4aGI0R2xTV3RNaW9yTEhvNmxEQlZQcEVCQU5NWDJmMnVGdVNBM3llUkdTTmhBdz09Cg==",
+            "url": "https://github.com/arnaudbaillehache-cpu/mixalto-site/releases/download/v4.0.48/Mixalto_4.0.48_x64-setup.exe"
         }
     }
 }
